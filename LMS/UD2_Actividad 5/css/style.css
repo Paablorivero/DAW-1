@@ -1,0 +1,202 @@
+.container {  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+  gap: 0px 0px;
+  grid-auto-flow: row;
+  grid-template-areas:
+    "Prod1 Prod2 Prod3"
+    "Prod4 Prod5 Prod6"
+    "Prod7 Prod8 Prod9";
+}
+
+.Prod1 {  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+  gap: 0px 0px;
+  grid-auto-flow: row;
+  grid-template-areas:
+    "Nombre Nombre Nombre"
+    "Imagen Imagen Descripcion"
+    "Imagen Imagen Precio";
+  grid-area: Prod1;
+}
+
+.Imagen { grid-area: Imagen; 
+  width: auto;
+  height: auto;
+}
+.Descripcion { grid-area: Descripcion; }
+
+.Precio { grid-area: Precio; }
+
+.Nombre { 
+  grid-area: Nombre;
+  background-color: #c2c7c2;
+  color: rgb(0, 0, 0);
+  text-align: center;
+  padding: 30px;
+  width: 100%;
+  border-radius: 80px;
+
+}
+
+
+.Prod2 {  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+  gap: 0px 0px;
+  grid-auto-flow: row;
+  grid-template-areas:
+    "Nombre 2 Nombre 2 Nombre 2"
+    "Img2 Img2 Des2"
+    "Img2 Img2 Precio2";
+  grid-area: Prod2;
+}
+
+.Nombre2 { grid-area: Nombre 2; }
+
+.Img2 { grid-area: Img2; }
+
+.Des2 { grid-area: Des2; }
+
+.Precio2 { grid-area: Precio2; }
+
+.Prod3 {  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+  gap: 0px 0px;
+  grid-auto-flow: row;
+  grid-template-areas:
+    "Nombre 3 Nombre 3 Nombre 3"
+    "Img3 Img3 Des3"
+    "Img3 Img3 Precio3";
+  grid-area: Prod3;
+}
+
+.Nombre3 { grid-area: Nombre 3; }
+
+.Img3 { grid-area: Img3; }
+
+.Des3 { grid-area: Des3; }
+
+.Precio3 { grid-area: Precio3; }
+
+.Prod4 {  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+  gap: 0px 0px;
+  grid-auto-flow: row;
+  grid-template-areas:
+    "Nombre4 Nombre4 Nombre4"
+    "Img4 Img4 Des4"
+    "Img4 Img4 Precio4";
+  grid-area: Prod4;
+}
+
+.Nombre4 { grid-area: Nombre4; }
+
+.Img4 { grid-area: Img4; }
+
+.Des4 { grid-area: Des4; }
+
+.Precio4 { grid-area: Precio4; }
+
+.Prod5 {  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+  gap: 0px 0px;
+  grid-auto-flow: row;
+  grid-template-areas:
+    "Nombre 5 Nombre 5 Nombre 5"
+    "Img5 Img5 Des5"
+    "Img5 Img5 Precio 5";
+  grid-area: Prod5;
+}
+
+.Nombre5 { grid-area: Nombre 5; }
+
+.Img5 { grid-area: Img5; }
+
+.Des5 { grid-area: Des5; }
+
+.Precio5 { grid-area: Precio 5; }
+
+.Prod6 {  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+  gap: 0px 0px;
+  grid-auto-flow: row;
+  grid-template-areas:
+    "Nombre 6 Nombre 6 Nombre 6"
+    "Img6 Img6 Des6"
+    "Img6 Img6 Precio 6";
+  grid-area: Prod6;
+}
+
+.Nombre6 { grid-area: Nombre 6; }
+
+.Img6 { grid-area: Img6; }
+
+.Des6 { grid-area: Des6; }
+
+.Precio6 { grid-area: Precio 6; }
+
+.Prod7 {  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+  gap: 0px 0px;
+  grid-auto-flow: row;
+  grid-template-areas:
+    "Nombre 7 Nombre 7 Nombre 7"
+    "Img7 Img7 Des7"
+    "Img7 Img7 Precio 7";
+  grid-area: Prod7;
+}
+
+.Nombre7 { grid-area: Nombre 7; }
+
+.Img7 { grid-area: Img7; }
+
+.Des7 { grid-area: Des7; }
+
+.Precio7 { grid-area: Precio 7; }
+
+.Prod8 {  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+  gap: 0px 0px;
+  grid-auto-flow: row;
+  grid-template-areas:
+    "Nombre 8 Nombre 8 Nombre 8"
+    "Img8 Img8 Des8"
+    "Img8 Img8 Precio 8";
+  grid-area: Prod8;
+}
+
+.Nombre8 { grid-area: Nombre 8; }
+
+.Img8 { grid-area: Img8; }
+
+.Des8 { grid-area: Des8; }
+
+.Precio8 { grid-area: Precio 8; }
+
+.Prod9 {  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+  gap: 0px 0px;
+  grid-auto-flow: row;
+  grid-template-areas:
+    "Nombre 9 Nombre 9 Nombre 9"
+    "Img9 Img9 Des9"
+    "Img9 Img9 Precio 9";
+  grid-area: Prod9;
+}
+
+.Nombre9 { grid-area: Nombre 9; }
+
+.Img9 { grid-area: Img9; }
+
+.Des9 { grid-area: Des9; }
+
+.Precio9 { grid-area: Precio 9; }

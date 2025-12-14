@@ -1,0 +1,37 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    padding: 20px;
+    background-image: url(https://st.depositphotos.com/1272497/1365/v/450/depositphotos_13658130-stock-illustration-yemek-fon.jpg);
+}
+
+h1 {
+    text-align:center;
+    color: #09b1ff;
+    top: 100px;
+}
+
+table {
+    width: 100%;
+    border: 1px;
+    margin: 20px 0;
+    position: absolute;
+    top: 140px;
+    left: 2px;
+}
+
+th, td {
+    border: 1px solid #918e8e;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #0a92d1;
+    color: white;
+}
+
+tr{
+    background-color: #d1cccc;
+}
+

@@ -1,0 +1,288 @@
+@media (max-width: 2000px) {
+.container {
+    display: grid; 
+    grid-template-columns: 1fr 1fr 1fr 1.1fr 0.3fr 1.6fr 1fr; 
+    grid-template-rows: 1.3fr 1.3fr 1.3fr 1fr; 
+    gap: 0px 0px; 
+    grid-template-areas: 
+      "descripcion descripcion descripcion descripcion . total total"
+      "producto1 producto1 producto1 producto1 . total total"
+      "producto2 producto2 producto2 producto2 . . ."
+      "producto3 producto3 producto3 producto3 . . ."; 
+  }
+ 
+  .total {
+    display: grid; 
+    grid-template-columns: 0fr 0,1fr; 
+    grid-template-rows: 0,1fr 0,1fr 0,1fr 0,1fr; 
+    gap: 0px 0px; 
+    grid-template-areas: 
+      ". ."
+      "totalnom totalnom"
+      "totaltitulo totalprecio"
+      ". ."; 
+    grid-area: total; 
+    background-color: rgb(241, 238, 238);
+    position: relative;
+    top: 10%;
+  }
+  .totalnom { 
+    grid-area: totalnom;
+    font-size: 200%;
+    border-bottom: solid;
+    border-bottom-color: rgb(153, 152, 152);
+    border-bottom-width: 1px;
+    border-bottom-width: 30%;
+   }
+  .totaltitulo { grid-area: totaltitulo; }
+  .totalprecio { grid-area: totalprecio; }
+  
+  .descripcion {  
+    display: grid;
+    grid-template-columns: 0,1fr 0,1fr 0,1fr 0,1fr;
+    grid-template-rows: 0,1fr 0,1fr 0,1fr;
+    gap: 0px 0px;
+    grid-auto-flow: row;
+    grid-template-areas:
+      "producto cantidad unidad totalnombre"
+      "producto cantidad unidad totalnombre"
+      "producto cantidad unidad totalnombre";
+    grid-area: descripcion;
+    border-bottom: solid;
+    position: relative;
+    bottom:50%;
+    border-bottom-color: rgb(153, 152, 152);
+    border-bottom-width: 2px;
+  }
+
+  
+  
+  .producto { 
+    grid-area: producto;
+    font-size: 90%;
+    position:relative;
+    top: 60%;
+    
+ }
+  
+  .cantidad { 
+    grid-area: cantidad;
+    font-size: 90%;
+    position:relative;
+    top: 60%;
+   }
+  
+  .unidad { 
+    grid-area: unidad;
+    font-size: 90%;
+    position:relative;
+    top: 60%;
+   }
+  
+  .totalnombre { 
+    grid-area: totalnombre;
+    font-size: 90%;
+    position:relative;
+    top: 60%;
+   }
+  
+  .producto1 {  
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    gap: 0px 0px;
+    grid-auto-flow: row;
+    grid-template-areas:
+      "nom1 cant1 preciounidad1 preciototal1"
+      "nom1 cant1 preciounidad1 preciototal1"
+      "nom1 cant1 preciounidad1 preciototal1";
+    grid-area: producto1;
+    border-bottom: solid;
+    border-bottom-color: rgb(104, 103, 103);
+    position: relative;
+    bottom: 50%;
+    border-bottom-width: 1px;
+  }
+  
+  .nom1 { 
+    grid-area: nom1;
+    position:relative;
+    top: 25%;
+  }
+  
+  .cant1 { 
+    grid-area: cant1;
+    position:relative;
+    top: 25%;
+    .quantity-container{
+      display: flex;
+      align-items: center;
+      border: 2%;
+    }
+    
+    .quantity-btn{
+      background-color: #ffffff;
+      color: rgb(0, 0, 0);
+      border: none;
+      padding: 10px;
+      cursor: pointer;
+      font-size: 16px;
+      border-radius: 4px;
+      border: 2%;
+      
+    }
+    
+    .quantity-display{
+      min-width: 40px;
+      text-align: center;
+      font-size: 18px;
+      font-weight: bold;
+      border: 2%;
+    }
+ }
+  
+  .preciounidad1 { 
+    grid-area: preciounidad1;
+    position:relative;
+    top: 25%;
+   }
+  
+  .preciototal1 { 
+    grid-area: preciototal1;
+    position:relative;
+    top: 25%;
+  }
+
+
+  
+  .producto2 {  
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    gap: 0px 0px;
+    grid-auto-flow: row;
+    grid-template-areas:
+      "nom2 cant2 preciounidad2 preciototal2"
+      "nom2 cant2 preciounidad2 preciototal2"
+      "nom2 cant2 preciounidad2 preciototal2";
+    grid-area: producto2;
+    border-bottom: solid;
+    border-bottom-color: rgb(104, 103, 103);
+    position: relative;
+    bottom: 60%;
+    border-bottom-width: 1px;
+  }
+  
+  .nom2 { 
+    grid-area: nom2;
+    position:relative;
+    top: 25%;
+}
+  
+  .cant2 { 
+    grid-area: cant2;
+    position:relative;
+    top: 25%;
+
+    .quantity-container2{
+      display: flex;
+      align-items: center;
+      border: 2%;
+    }
+    
+    .quantity-btn2 {
+      background-color: #ffffff;
+      color: rgb(0, 0, 0);
+      border: none;
+      padding: 10px;
+      cursor: pointer;
+      font-size: 16px;
+      border-radius: 4px;
+      border: 2%;
+      
+    }
+    
+    .quantity-display2 {
+      min-width: 40px;
+      text-align: center;
+      font-size: 18px;
+      font-weight: bold;
+      border: 2%;
+    }
+ }
+  .preciounidad2 { 
+    grid-area: preciounidad2;
+    position:relative;
+    top: 25%;
+  }
+  
+  .preciototal2 { 
+    grid-area: preciototal2;
+    position:relative;
+    top: 25%;
+  }
+
+
+
+  .producto3 {  
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    gap: 0px 0px;
+    grid-auto-flow: row;
+    grid-template-areas:
+      "nom3 cant3 preciounidad3 preciototal3"
+      "nom3 cant3 preciounidad3 preciototal3"
+      "nom3 cant3 preciounidad3 preciototal3";
+    grid-area: producto3;
+    position: relative;
+    bottom: 70%;
+  }
+  
+  .nom3 { grid-area: nom3;
+    position:relative;
+    top: 25%;
+}
+  
+  .cant3 { 
+    grid-area: cant3;
+    position:relative;
+    top: 25%;
+    .quantity-container {
+      display: flex;
+      align-items: center;
+      
+      border: 2%;
+    }
+    
+    .quantity-btn {
+      background-color: #ffffff;
+      color: rgb(0, 0, 0);
+      border: none;
+      padding: 10px;
+      cursor: pointer;
+      font-size: 16px;
+      border-radius: 4px;
+      border: 2%;
+    }
+    
+    .quantity-display {
+      min-width: 40px;
+      text-align: center;
+      font-size: 18px;
+      font-weight: bold;
+      border: 2%;
+    }
+ }
+  .preciounidad3 {
+    grid-area: preciounidad3;
+    position:relative;
+    top: 25%;
+  }
+  
+  .preciototal3 { 
+    grid-area: preciototal3;
+    position:relative;
+    top: 25%;
+  }
+}
